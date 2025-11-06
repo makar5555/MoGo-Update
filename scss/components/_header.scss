@@ -1,0 +1,39 @@
+@use "../utils/variables" as *;
+
+.header {
+  padding-top: 17px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+&-container{
+  display: flex;
+  justify-content: space-between;
+}
+
+&__nav {
+  padding-top: 15px;
+  font-family: var(--main-font);
+}
+
+&__logo {
+  padding-bottom: 12px;
+  color: var(--primary-button-color);
+  font-family: var(--main-font);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 100%;
+}
+
+&__list{
+  display: flex;
+  gap: 55px;
+  text-transform: uppercase;
+}
+&__link{
+  color: var(--primary-button-color);
+}
+&__link:hover{
+  color: var(--third-color-text);
+}
+}

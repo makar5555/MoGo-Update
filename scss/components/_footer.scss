@@ -1,0 +1,32 @@
+@use "../utils/variables" as *;
+.footer{
+  padding-bottom: 10px;
+}
+.footer-container{
+  border-top: 1px solid rgba(182, 182, 182, 1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--main-font);
+}
+.footer-link{
+  color: var(--third-color-text);
+}
+.footer-form{
+  display: flex;
+}
+.footer-input{
+  /*flex-wrap: nowrap;*/
+  border: 2px solid var(--primary-text);
+  border-right: none;
+}
+.footer-button {
+  padding-top: 9px;
+  padding-bottom: 10px;
+  background-color: var(--secondary-text-title);
+  border: none;
+  color: var(--but-color);
+  font-size: 14px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
