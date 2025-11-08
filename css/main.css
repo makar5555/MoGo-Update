@@ -124,8 +124,6 @@ body {
 .service__list {
   display: flex;
   flex-wrap: wrap;
-  -moz-column-gap: 70px;
-       column-gap: 70px;
   justify-content: center;
 }
 .service__item {
@@ -154,6 +152,16 @@ body {
   font-size: 30px;
   text-transform: uppercase;
   text-align: center;
+}
+.service__title::after {
+  content: "";
+  display: block;
+  margin: auto;
+  margin-top: 40px;
+  width: 60px;
+  height: 4px;
+  background-color: var(--third-color-text);
+  margin-bottom: 65px;
 }
 .service__text {
   font-size: 15px;
@@ -203,6 +211,16 @@ body {
   line-height: 100%;
   text-transform: uppercase;
   text-align: center;
+}
+.about__title::after {
+  content: "";
+  display: block;
+  margin: auto;
+  margin-top: 40px;
+  width: 60px;
+  height: 4px;
+  background-color: var(--third-color-text);
+  margin-bottom: 65px;
 }
 .about__text {
   text-align: center;

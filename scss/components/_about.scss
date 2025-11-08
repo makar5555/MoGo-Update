@@ -23,6 +23,16 @@
   line-height: 100%;
   text-transform: uppercase;
   text-align: center;
+  &__title::after {
+  content: "";
+  display: block;
+  margin: auto;
+  margin-top: 40px;
+  width: 60px;
+  height: 4px;
+  background-color: var(--third-color-text);
+  margin-bottom: 65px;
+}
 }
 
 
